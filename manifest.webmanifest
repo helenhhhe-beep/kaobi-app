@@ -1,0 +1,16 @@
+{
+  "name": "船舶系统 · 教师编三科日课",
+  "short_name": "船舶系统",
+  "description": "教师编三科备考日课：教综、信息技术、小学数学。离线可用，数据存在本机。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f1ea",
+  "theme_color": "#3b55d9",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
